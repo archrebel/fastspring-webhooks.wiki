@@ -15,13 +15,12 @@ The clear structure of webhooks was the reason why we have introduced a class hi
 
 The base class of all webhook events, the _WebHookEvent_, defines attributes common for all event kinds. On the other hand, each subclass shown in the diagram defines its own specific payload and targets a particular event kind. 
 
+Webhook events are always sent within the _Event_ structure. In order to make event processing an easy task for the consuming application, we have defined _EventVisitor_ interface that needs to be implemented by a webhook consumer. 
+
 As an example, please see the diagram below, showing the definition of _SubscriptionActivatedEvent_. 
 
 [[images/SubscriptionActivatedWebHook.png]]
 
 The _SubscriptionActivatedEvent _simply subclasses _WebHookEvent _and defines template substitution relation that specifies _SubscriptionActivatedPayload _as the payload of this particular kind of event. 
 
-# Event Processing
-Webhook events are always sent within the _Event_ structure. In order to make event processing an easy task for the consuming application, we have defined _EventVisitor_ interface that needs to be implemented by a webhook consumer. 
-
-In our experience, the Visitor design pattern always comes handy when dealing with class hierarchies that need to be processed in different ways. 
+For more information, do not hesitate to contact us or to browse the model and the source code of the project. 
