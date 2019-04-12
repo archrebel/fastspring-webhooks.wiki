@@ -21,6 +21,6 @@ As an example, please see the diagram below, showing the definition of _Subscrip
 
 [[images/SubscriptionActivatedWebHook.png]]
 
-The _SubscriptionActivatedEvent _simply subclasses _WebHookEvent _and defines template substitution relation that specifies _SubscriptionActivatedPayload _as the payload of this particular kind of event. 
+The _SubscriptionActivatedEvent_ simply subclasses _WebHookEvent_ and defines template substitution relation that specifies _SubscriptionActivatedPayload_ as the payload of this particular kind of event. 
 
 For more information, do not hesitate to contact us or to browse the model and the source code of the project. 
