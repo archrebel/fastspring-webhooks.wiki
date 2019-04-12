@@ -22,6 +22,6 @@ As an example, please see the diagram below, showing the definition of _Subscrip
 The _SubscriptionActivatedEvent _simply subclasses _WebHookEvent _and defines template substitution relation that specifies _SubscriptionActivatedPayload _as the payload of this particular kind of event. 
 
 # Event Processing
-Webhook events are always sent within the _Event _structure. In order to make event processing an easy task for the consuming application, we have defined _EventVisitor _interface that needs to be implemented by a webhook consumer. 
+Webhook events are always sent within the _Event_ structure. In order to make event processing an easy task for the consuming application, we have defined _EventVisitor_ interface that needs to be implemented by a webhook consumer. 
 
 In our experience, the Visitor design pattern always comes handy when dealing with class hierarchies that need to be processed in different ways. 
