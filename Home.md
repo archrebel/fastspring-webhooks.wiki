@@ -17,7 +17,7 @@ The base class of all webhook events, the _WebHookEvent_, defines attributes com
 
 Webhook events are always encapsulated within the _Notification_ structure. 
 
-In order to make event processing an easy task for the consuming application, we have defined _EventVisitor_ interface that needs to be implemented by a webhook consumer. Following the Visitor design pattern, it defines a method for each concrete _WebHookEvent_. 
+In order to make event processing an easy task for the consuming application, we have defined _EventVisitor_ interface that needs to be implemented by a webhook consumer. Following the Visitor design pattern, it defines a method for processing each concrete _WebHookEvent_. 
 
 As an example, please see the diagram below, showing the definition of _SubscriptionActivatedEvent_: 
 
