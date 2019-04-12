@@ -13,7 +13,7 @@ The clear structure of webhooks was the reason why we have introduced a class hi
 
 [[images/Webhooks.png]]
 
-The base class of all webhook events, the _WebHookEvent_, defines attributes common for all event kinds. On the other hand, each subclass shown in the diagram defines its own specific payload and targets a particular event kind. 
+The base class of all webhook events, the _WebHookEvent_, defines attributes common for all types of events. On the other hand, each subclass shown in the diagram defines its own specific payload and targets a particular event kind. 
 
 Webhook events are always encapsulated within the _Event_ structure. In order to make event processing an easy task for the consuming application, we have defined _EventVisitor_ interface that needs to be implemented by a webhook consumer. Following the Visitor design pattern, it defines a method for each concrete _WebHookEvent_. 
 
