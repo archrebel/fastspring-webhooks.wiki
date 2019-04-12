@@ -7,7 +7,7 @@ Webhooks can be easily imagined as event notifications, emitted by an event prod
 
 All webhooks share the same structure:
  * common header and
- * even -specific message payload. 
+ * event-specific message payload. 
 
 The clear structure of webhooks was the reason why we have introduced a class hierarchy to model them.
 
