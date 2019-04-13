@@ -12,11 +12,13 @@ All webhooks share the same structure:
 To get started with the library, download it and build using maven: **mvn clean install**. 
 
 Then you can add the dependency to your project:
-`<dependency>
-            <groupId>com.archetypesoftware</groupId>
-            <artifactId>fastspring-webhooks</artifactId>
-            <version>1.0-SNAPSHOT</version>
-</dependency>`
+```xml
+<dependency>
+    <groupId>com.archetypesoftware</groupId>
+    <artifactId>fastspring-webhooks</artifactId>
+    <version>1.0-SNAPSHOT</version>
+</dependency>
+```
 
 # Description of Concepts
 
