@@ -1,6 +1,7 @@
 Welcome to the fastspring-webhooks wiki!
 
 This page briefly introduces concepts needed to get started with processing FastSpring webhooks within your project. 
+For more information about FastSpring webhooks, please see [the official guide.](http://docs.fastspring.com/integrating-with-fastspring/webhooks)
 # Overview
 
 Webhooks can be easily imagined as event notifications, emitted by an event producer - in this case, the FastSpring. These event notifications are transferred as JSON objects, carried by the HTTP protocol, to the predefined web endpoints - event message consumers. 
