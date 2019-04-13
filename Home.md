@@ -8,6 +8,17 @@ Webhooks can be easily imagined as event notifications, emitted by an event prod
 All webhooks share the same structure:
  * common header and
  * event-specific message payload. 
+# Maven Dependency
+To get started with the library, download it and build using maven: **mvn clean install**. 
+
+Then you can add the dependency to your project:
+`<dependency>
+            <groupId>com.archetypesoftware</groupId>
+            <artifactId>fastspring-webhooks</artifactId>
+            <version>1.0-SNAPSHOT</version>
+</dependency>`
+
+# Description of Concepts
 
 The clear structure of webhooks was the reason why we have introduced a class hierarchy to model them:
 
