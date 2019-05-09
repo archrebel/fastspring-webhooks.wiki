@@ -23,13 +23,13 @@ Then you can add the dependency to your project:
 
 # Description of Concepts
 
-The clear structure of webhooks was the reason why we have introduced a class hierarchy to model them:
+The clear structure of webhooks events was the reason why we have introduced a class hierarchy to model them:
 
 [[images/Webhooks.png]]
 
-The base class of all webhook events, the _WebHookEvent_, defines attributes common for all types of events. On the other hand, each subclass shown in the diagram defines its own specific payload and refers to a particular event kind. 
+The base class of all webhook events, the _WebHookEvent_, defines attributes common for all types of events. On the other hand, each subclass shown in the diagram defines its own specific payload and is meant to represent a particular event (webhook) kind. 
 
-Webhook events are always encapsulated within the _Notification_ structure. 
+Webhook events are always encapsulated within the _Notification_ structure, and one _Notification_ may include several _WebHookEvents_ at once. 
 
 In order to make event processing an easy task for the consuming application, we have defined _EventVisitor_ interface that needs to be implemented by a webhook consumer. Following the Visitor design pattern, it defines a method for processing each concrete _WebHookEvent_. 
 
